@@ -1,4 +1,4 @@
-var CACHE_NAME = 'kearney-tax-v4';
+var CACHE_NAME = 'kearney-tax-v5';
 var urlsToCache = [
     './',
     './index.html',
